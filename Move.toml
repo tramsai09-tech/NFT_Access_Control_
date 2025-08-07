@@ -1,0 +1,17 @@
+[package]
+name = "NFT_Access_Control"
+version = "1.0.0"
+authors = []
+
+[addresses]
+ramsai_adress="c8ee58736523640b386f25fcfa69826b5e8900cc195ea9837a7260ed327bf99a"
+
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
